@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>neo</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260509093101WPDZ45</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>2026050909310127ZMAR</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>ActívatEF</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>¿Sabías que moverte cada día puede mejorar tu salud y tu bienestar?</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Laura Rodríguez Pérez</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>neo</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1778311841809</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-1778308913558-m3rz6ylpf</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Inicio</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Inicio</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778308913558-m3rz6ylpf</odePageId>
+      <odeBlockId>block-1778309161645-rtykg68g5</odeBlockId>
+      <blockName>¿Qué es esto?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778308913558-m3rz6ylpf</odePageId>
+          <odeBlockId>block-1778309161645-rtykg68g5</odeBlockId>
+          <odeIdeviceId>idevice-1778309161642-1hmfrcxsr</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Bienvenido/a a ActívatEF</strong></p>
+<p>¿Sabías que moverte cada día puede mejorar tu salud y tu bienestar?</p>
+<p>En este proyecto aprenderás a:</p>
+<p>Mejorar tus hábitos saludables.<br />Realizar actividad física de forma consciente.<br />Usar la tecnología de manera responsable y segura.<br />Registrar tus progresos en un diario digital.<br />Durante las próximas sesiones investigarás, te moverás, trabajarás en equipo y crearás tu propio diario ActívatEF.</p>
+<p><strong>¿Estás preparado/a para activarte?</strong></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778309161642-1hmfrcxsr","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Bienvenido/a a ActívatEF</strong></p>\n<p>¿Sabías que moverte cada día puede mejorar tu salud y tu bienestar?</p>\n<p>En este proyecto aprenderás a:</p>\n<p>Mejorar tus hábitos saludables.<br />Realizar actividad física de forma consciente.<br />Usar la tecnología de manera responsable y segura.<br />Registrar tus progresos en un diario digital.<br />Durante las próximas sesiones investigarás, te moverás, trabajarás en equipo y crearás tu propio diario ActívatEF.</p>\n<p><strong>¿Estás preparado/a para activarte?</strong></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778308931145-x61x7h44u</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Presentación del proyecto</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación del proyecto</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778308931145-x61x7h44u</odePageId>
+      <odeBlockId>block-1778309281868-gm27sdsho</odeBlockId>
+      <blockName>¿Quiénes somos?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778308931145-x61x7h44u</odePageId>
+          <odeBlockId>block-1778309281868-gm27sdsho</odeBlockId>
+          <odeIdeviceId>idevice-1778309281865-qoro30oyh</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Este proyecto se llama <strong>ActívatEF</strong> y tiene como objetivo ayudarte a conocer y mejorar tus hábitos de vida saludable.</p>
+<p>A lo largo de este proyecto:</p>
+<p>Investigarás sobre la importancia de la actividad física.<br /></p>
+<p>Participarás en diferentes actividades y retos motrices.<br /></p>
+<p>Registrarás tus progresos y sensaciones.</p>
+<p>El objetivo principal es fomentar hábitos de vida saludable mediante la práctica de actividad física, la reflexión personal y el uso responsable de las tecnologías digitales.</p>
+<p>A lo largo del proyecto, el alumnado realizará diferentes tareas individuales y cooperativas utilizando herramientas digitales de forma segura y responsable.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778309281865-qoro30oyh","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Este proyecto se llama <strong>ActívatEF</strong> y tiene como objetivo ayudarte a conocer y mejorar tus hábitos de vida saludable.</p>\n<p>A lo largo de este proyecto:</p>\n<p>Investigarás sobre la importancia de la actividad física.<br /></p>\n<p>Participarás en diferentes actividades y retos motrices.<br /></p>\n<p>Registrarás tus progresos y sensaciones.</p>\n<p>El objetivo principal es fomentar hábitos de vida saludable mediante la práctica de actividad física, la reflexión personal y el uso responsable de las tecnologías digitales.</p>\n<p>A lo largo del proyecto, el alumnado realizará diferentes tareas individuales y cooperativas utilizando herramientas digitales de forma segura y responsable.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778308935556-ks7vxusjp</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Producto final</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Producto final</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778308935556-ks7vxusjp</odePageId>
+      <odeBlockId>block-1778309436467-cnwlwzjib</odeBlockId>
+      <blockName>Diario digital ActívatEF</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778308935556-ks7vxusjp</odePageId>
+          <odeBlockId>block-1778309436467-cnwlwzjib</odeBlockId>
+          <odeIdeviceId>idevice-1778309436464-iav4i7gk5</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Al final del proyecto, crearás tu propio diario digital ActívatEF.</p>
+<p>En él tendrás que incluir:</p>
+<p>Las actividades físicas que has realizado<br />El tiempo dedicado<br />Cómo te has sentido en cada sesión<br />Qué aspectos puedes mejorar<br />Este diario te ayudará a reflexionar sobre tus hábitos y tu salud, y a ser más consciente de tu progreso.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778309436464-iav4i7gk5","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Al final del proyecto, crearás tu propio diario digital ActívatEF.</p>\n<p>En él tendrás que incluir:</p>\n<p>Las actividades físicas que has realizado<br />El tiempo dedicado<br />Cómo te has sentido en cada sesión<br />Qué aspectos puedes mejorar<br />Este diario te ayudará a reflexionar sobre tus hábitos y tu salud, y a ser más consciente de tu progreso.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778308945389-86ps6qq5z</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Seguridad digital</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Seguridad digital</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778308945389-86ps6qq5z</odePageId>
+      <odeBlockId>block-1778309541400-nozjvqm1b</odeBlockId>
+      <blockName>Contenido DUA</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778308945389-86ps6qq5z</odePageId>
+          <odeBlockId>block-1778309541400-nozjvqm1b</odeBlockId>
+          <odeIdeviceId>idevice-1778309541397-yqb7vqzmt</odeIdeviceId>
+          <odeIdeviceTypeName>udl-content</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-udlContent exe-udlContent-engagement"><section class="exe-udlContent-block js-hidden"><header class="exe-udlContent-header"><h2 style="display:none;">Protege tus datos</h2></header><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p>No compartas información personal como:</p>
+<p>Dirección<br>Teléfono<br>Datos privados</p></div></div></section><section class="exe-udlContent-block js-hidden"><header class="exe-udlContent-header"><h2 style="display:none;">Uso responsable</h2></header><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p>Respeta a los demás<br>No publiques sin permiso<br>Piensa antes de compartir</p></div></div></section><section class="exe-udlContent-block js-hidden"><header class="exe-udlContent-header"><h2 style="display:none;">Evita riesgos</h2></header><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p>No hables con desconocidos<br>No abras enlaces sospechosos<br>Pide ayuda si algo no te gusta</p></div></div></section><section class="exe-udlContent-block js-hidden"><header class="exe-udlContent-header"><h2 style="display:none;">Respeto digital</h2></header><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p>No copies contenido<br>Respeta imágenes<br>Cuida tu identidad digital</p></div></div></section></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778308945389-86ps6qq5z</odePageId>
+      <odeBlockId>block-1778309909790-1sipibpvv</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778308945389-86ps6qq5z</odePageId>
+          <odeBlockId>block-1778309909790-1sipibpvv</odeBlockId>
+          <odeIdeviceId>idevice-1778309909786-vyuzwuzkv</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1778309909786-vyuzwuzkv" title="" href="{{context_path}}/content/resources/Protege tu identidad digital.png" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Protege tu identidad digital.png" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778309909786-vyuzwuzkv","img_0":{"img":"{{context_path}}/content/resources/Protege tu identidad digital.png","thumbnail":"{{context_path}}/content/resources/Protege tu identidad digital.png","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778308951162-ev8sz9jdj</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Recursos para el alumnado</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos para el alumnado</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778308951162-ev8sz9jdj</odePageId>
+      <odeBlockId>block-1778310038123-hlzubtpal</odeBlockId>
+      <blockName>Padlet</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778308951162-ev8sz9jdj</odePageId>
+          <odeBlockId>block-1778310038123-hlzubtpal</odeBlockId>
+          <odeIdeviceId>idevice-1778310038120-t9neealvv</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><iframe width="100%" height="600" src="https://padlet.com/embed/nfncogmbbcayp1mk" frameborder="0"></iframe></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778310038120-t9neealvv","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><iframe width=\"100%\" height=\"600\" src=\"https://padlet.com/embed/nfncogmbbcayp1mk\" frameborder=\"0\"></iframe></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778308959500-5k0ko6dg9</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Recursos para el profesorado</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos para el profesorado</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778308959500-5k0ko6dg9</odePageId>
+      <odeBlockId>block-1778310152327-g56gducl3</odeBlockId>
+      <blockName>Symbaloo</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778308959500-5k0ko6dg9</odePageId>
+          <odeBlockId>block-1778310152327-g56gducl3</odeBlockId>
+          <odeIdeviceId>idevice-1778310152326-dysd9xvm0</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En este espacio se recogen herramientas digitales útiles para el desarrollo del proyecto ActívatEF y la práctica docente en Educación Física.</p>
+<p>Puedes acceder a ellas pinchando aquí:</p>
+<p><a href="https://www.symbaloo.com/embed/activatef" title="">¡Púlsame!</a></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778310152326-dysd9xvm0","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En este espacio se recogen herramientas digitales útiles para el desarrollo del proyecto ActívatEF y la práctica docente en Educación Física.</p>\n<p>Puedes acceder a ellas pinchando aquí:</p>\n<p><a href=\"https://www.symbaloo.com/embed/activatef\" title=\"\">¡Púlsame!</a></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778308974377-linaj1jtd</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Línea temporal</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Línea temporal</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778308974377-linaj1jtd</odePageId>
+      <odeBlockId>block-1778310485105-grnfo7lz0</odeBlockId>
+      <blockName>Mapa mental</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778308974377-linaj1jtd</odePageId>
+          <odeBlockId>block-1778310485105-grnfo7lz0</odeBlockId>
+          <odeIdeviceId>idevice-1778310485101-soyiy6do2</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>A continuación se muestra la organización del proyecto ActívatEF a lo largo de las sesiones, indicando las actividades, agrupamientos y herramientas utilizadas.</p>
+<p> </p>
+<div style="position: relative; width: 100%; height: 0; padding-top: 56.2500%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;"><iframe width="100" height="100" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;" loading="lazy" src="https://www.canva.com/design/DAHIP80YDeA/hedHCC96i5hHbypKZKCbqg/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen" data-mce-fragment="1">
+  </iframe></div>
+<p><a href="https://www.canva.com/design/DAHIP80YDeA/hedHCC96i5hHbypKZKCbqg/view?utm_content=DAHIP80YDeA&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link" target="_blank" rel="noopener">Mapa Mental Lluvia de Ideas Proyecto Infantil Ilustrado Multicolor</a> de Laura Rodriguez</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778310485101-soyiy6do2","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>A continuación se muestra la organización del proyecto ActívatEF a lo largo de las sesiones, indicando las actividades, agrupamientos y herramientas utilizadas.</p>\n<p> </p>\n<div style=\"position: relative; width: 100%; height: 0; padding-top: 56.2500%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;\"><iframe width=\"100\" height=\"100\" style=\"position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;\" loading=\"lazy\" src=\"https://www.canva.com/design/DAHIP80YDeA/hedHCC96i5hHbypKZKCbqg/view?embed\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\" data-mce-fragment=\"1\">\n  </iframe></div>\n<p><a href=\"https://www.canva.com/design/DAHIP80YDeA/hedHCC96i5hHbypKZKCbqg/view?utm_content=DAHIP80YDeA&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link\" target=\"_blank\" rel=\"noopener\">Mapa Mental Lluvia de Ideas Proyecto Infantil Ilustrado Multicolor</a> de Laura Rodriguez</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778308986627-28883415h</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Tareas y criterios de evaluación</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tareas y criterios de evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778308986627-28883415h</odePageId>
+      <odeBlockId>block-1778310581056-b74zeuk7b</odeBlockId>
+      <blockName>Criterios de evaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778308986627-28883415h</odePageId>
+          <odeBlockId>block-1778310581056-b74zeuk7b</odeBlockId>
+          <odeIdeviceId>idevice-1778310581054-io95ozk7c</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Durante el desarrollo del proyecto ActívatEF se utilizarán diferentes instrumentos de evaluación para valorar el aprendizaje del alumnado de forma completa.</p>
+<p>Evaluación del proyecto ActívatEF.</p>
+<p>Durante el desarrollo del proyecto se evaluará el aprendizaje del alumnado mediante diferentes instrumentos.</p>
+<p>Se tendrán en cuenta:</p>
+<p>La participación activa en las actividades.<br />El esfuerzo y la implicación.<br />La mejora de los hábitos saludables.<br />La elaboración del diario digital.<br />Para ello se utilizarán diferentes herramientas como la rúbrica, el exit ticket y cuestionarios digitales.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778310581054-io95ozk7c","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Durante el desarrollo del proyecto ActívatEF se utilizarán diferentes instrumentos de evaluación para valorar el aprendizaje del alumnado de forma completa.</p>\n<p>Evaluación del proyecto ActívatEF.</p>\n<p>Durante el desarrollo del proyecto se evaluará el aprendizaje del alumnado mediante diferentes instrumentos.</p>\n<p>Se tendrán en cuenta:</p>\n<p>La participación activa en las actividades.<br />El esfuerzo y la implicación.<br />La mejora de los hábitos saludables.<br />La elaboración del diario digital.<br />Para ello se utilizarán diferentes herramientas como la rúbrica, el exit ticket y cuestionarios digitales.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778308986627-28883415h</odePageId>
+      <odeBlockId>block-1778310641284-f93i2j3dq</odeBlockId>
+      <blockName>Tabla</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778308986627-28883415h</odePageId>
+          <odeBlockId>block-1778310641284-f93i2j3dq</odeBlockId>
+          <odeIdeviceId>idevice-1778310641283-tkpzw3rne</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1778310641283-tkpzw3rne" title="" href="{{context_path}}/content/resources/Captura de pantalla 2026-04-30 a las 20.12.22.png" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Captura de pantalla 2026-04-30 a las 20.12.22.png" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778310641283-tkpzw3rne","img_0":{"img":"{{context_path}}/content/resources/Captura de pantalla 2026-04-30 a las 20.12.22.png","thumbnail":"{{context_path}}/content/resources/Captura de pantalla 2026-04-30 a las 20.12.22.png","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778308999951-vvxs8j1la</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Instrumentos de evaluación</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778308999951-vvxs8j1la</odePageId>
+      <odeBlockId>block-1778310718200-rfbhiizis</odeBlockId>
+      <blockName>Rúbrica de evaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778308999951-vvxs8j1la</odePageId>
+          <odeBlockId>block-1778310718200-rfbhiizis</odeBlockId>
+          <odeIdeviceId>idevice-1778310718199-uevz7lvjg</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1778310718199-uevz7lvjg" title="" href="{{context_path}}/content/resources/Captura de pantalla 2026-04-30 a las 19.34.28.png" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Captura de pantalla 2026-04-30 a las 19.34.28.png" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778310718199-uevz7lvjg","img_0":{"img":"{{context_path}}/content/resources/Captura de pantalla 2026-04-30 a las 19.34.28.png","thumbnail":"{{context_path}}/content/resources/Captura de pantalla 2026-04-30 a las 19.34.28.png","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778308999951-vvxs8j1la</odePageId>
+      <odeBlockId>block-1778310754058-xk3otxld9</odeBlockId>
+      <blockName>Autoevaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778308999951-vvxs8j1la</odePageId>
+          <odeBlockId>block-1778310754058-xk3otxld9</odeBlockId>
+          <odeIdeviceId>idevice-1778310754058-jzvi25b25</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Exit-Ticket (reflexión final):</p>
+<p>Al finalizar algunas sesiones, el alumnado responderá a preguntas breves como:</p>
+<p>¿Qué he aprendido hoy?<br />¿Qué me ha resultado más difícil?<br />¿Cómo me he sentido?<br />¿Qué puedo mejorar?</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778310754058-jzvi25b25","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Exit-Ticket (reflexión final):</p>\n<p>Al finalizar algunas sesiones, el alumnado responderá a preguntas breves como:</p>\n<p>¿Qué he aprendido hoy?<br />¿Qué me ha resultado más difícil?<br />¿Cómo me he sentido?<br />¿Qué puedo mejorar?</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778308999951-vvxs8j1la</odePageId>
+      <odeBlockId>block-1778310771780-nu1ev8fwo</odeBlockId>
+      <blockName>Ticket de salida</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778308999951-vvxs8j1la</odePageId>
+          <odeBlockId>block-1778310771780-nu1ev8fwo</odeBlockId>
+          <odeIdeviceId>idevice-1778310771779-45gabf94n</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1778310771779-45gabf94n" title="" href="{{context_path}}/content/resources/Captura de pantalla 2026-04-30 a las 20.03.44.png" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Captura de pantalla 2026-04-30 a las 20.03.44.png" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778310771779-45gabf94n","img_0":{"img":"{{context_path}}/content/resources/Captura de pantalla 2026-04-30 a las 20.03.44.png","thumbnail":"{{context_path}}/content/resources/Captura de pantalla 2026-04-30 a las 20.03.44.png","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778308999951-vvxs8j1la</odePageId>
+      <odeBlockId>block-1778311290470-e0bq52w60</odeBlockId>
+      <blockName>Kahoot</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778308999951-vvxs8j1la</odePageId>
+          <odeBlockId>block-1778311290470-e0bq52w60</odeBlockId>
+          <odeIdeviceId>idevice-1778311290464-bd1gqm5kh</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Se utilizará un cuestionario digital mediante Kahoot para evaluar los conocimientos adquiridos sobre hábitos saludables y el uso responsable de la tecnología.</p>
+<p>Puedes acceder al cuestionario en el siguiente enlace:</p>
+<p><a href="https://create.kahoot.it/share/activatef/f1044e00-97c9-4516-afcf-b1edbc99d868" title="">¡Púlsame!</a></p>
+<p>Este cuestionario permite obtener resultados inmediatos, facilitando la evaluación del aprendizaje del alumnado.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778311290464-bd1gqm5kh","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Se utilizará un cuestionario digital mediante Kahoot para evaluar los conocimientos adquiridos sobre hábitos saludables y el uso responsable de la tecnología.</p>\n<p>Puedes acceder al cuestionario en el siguiente enlace:</p>\n<p><a href=\"https://create.kahoot.it/share/activatef/f1044e00-97c9-4516-afcf-b1edbc99d868\" title=\"\">¡Púlsame!</a></p>\n<p>Este cuestionario permite obtener resultados inmediatos, facilitando la evaluación del aprendizaje del alumnado.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778309008766-ne82lufry</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía didáctica</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778309008766-ne82lufry</odePageId>
+      <odeBlockId>block-1778311376267-pr0rmme9h</odeBlockId>
+      <blockName>Guía didáctica del proyecto AtívatEF</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778309008766-ne82lufry</odePageId>
+          <odeBlockId>block-1778311376267-pr0rmme9h</odeBlockId>
+          <odeIdeviceId>idevice-1778311376267-7ryg937u7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Esta propuesta está dirigida al alumnado de 6º de Educación Primaria en el área de Educación Física.</p>
+<p>El objetivo principal es fomentar hábitos de vida saludable mediante la actividad física, la reflexión personal y el uso responsable de las tecnologías digitales.</p>
+<p><img src="{{context_path}}/content/resources/Captura de pantalla 2026-04-30 a las 20.12.22.png" /></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778311376267-7ryg937u7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Esta propuesta está dirigida al alumnado de 6º de Educación Primaria en el área de Educación Física.</p>\n<p>El objetivo principal es fomentar hábitos de vida saludable mediante la actividad física, la reflexión personal y el uso responsable de las tecnologías digitales.</p>\n<p><img src=\"{{context_path}}/content/resources/Captura de pantalla 2026-04-30 a las 20.12.22.png\" /></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778309008766-ne82lufry</odePageId>
+      <odeBlockId>block-1778311476264-7lxa0ssog</odeBlockId>
+      <blockName>Organización</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778309008766-ne82lufry</odePageId>
+          <odeBlockId>block-1778311476264-7lxa0ssog</odeBlockId>
+          <odeIdeviceId>idevice-1778311476262-f3kaqrxii</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>El proyecto se organiza en diferentes tareas que permiten desarrollar las competencias del alumnado de forma progresiva.</p>
+<p>Se utilizan metodologías activas que favorecen la participación, el aprendizaje significativo y el trabajo cooperativo.</p>
+<p>Se integran herramientas digitales como Canva, Padlet o Kahoot, permitiendo al alumnado desarrollar su competencia digital de forma responsable, segura y crítica.</p>
+<p>Se tienen en cuenta los principios del Diseño Universal para el Aprendizaje (DUA), favoreciendo la inclusión y la atención a la diversidad del alumnado.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778311476262-f3kaqrxii","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>El proyecto se organiza en diferentes tareas que permiten desarrollar las competencias del alumnado de forma progresiva.</p>\n<p>Se utilizan metodologías activas que favorecen la participación, el aprendizaje significativo y el trabajo cooperativo.</p>\n<p>Se integran herramientas digitales como Canva, Padlet o Kahoot, permitiendo al alumnado desarrollar su competencia digital de forma responsable, segura y crítica.</p>\n<p>Se tienen en cuenta los principios del Diseño Universal para el Aprendizaje (DUA), favoreciendo la inclusión y la atención a la diversidad del alumnado.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778309088579-n4oknajo8</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>10</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778309088579-n4oknajo8</odePageId>
+      <odeBlockId>block-1778311545867-a8kdovmz5</odeBlockId>
+      <blockName>Información</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778309088579-n4oknajo8</odePageId>
+          <odeBlockId>block-1778311545867-a8kdovmz5</odeBlockId>
+          <odeIdeviceId>idevice-1778311545865-59n41m8c9</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Autora: Laura Rodríguez Pérez<br />Centro: CEIP Virgen de la Paz (Vícar, Almería)</p>
+<p>Proyecto: ActívatEF</p>
+<p>Descripción:<br />Este recurso educativo ha sido diseñado como una Situación de Aprendizaje para el área de Educación Física en 6º de Educación Primaria, con el objetivo de fomentar hábitos de vida saludable mediante la actividad física y el uso responsable de las tecnologías digitales.</p>
+<p>Licencia:<br />Este recurso se comparte bajo licencia Creative Commons Reconocimiento - Compartir Igual (CC BY-SA).</p>
+<p>Los recursos utilizados (imágenes, vídeos y materiales digitales) respetan los derechos de autor y han sido seleccionados para uso educativo.</p>
+<p>Este recurso puede ser reutilizado y adaptado para otros contextos educativos, respetando la licencia indicada.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778311545865-59n41m8c9","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Autora: Laura Rodríguez Pérez<br />Centro: CEIP Virgen de la Paz (Vícar, Almería)</p>\n<p>Proyecto: ActívatEF</p>\n<p>Descripción:<br />Este recurso educativo ha sido diseñado como una Situación de Aprendizaje para el área de Educación Física en 6º de Educación Primaria, con el objetivo de fomentar hábitos de vida saludable mediante la actividad física y el uso responsable de las tecnologías digitales.</p>\n<p>Licencia:<br />Este recurso se comparte bajo licencia Creative Commons Reconocimiento - Compartir Igual (CC BY-SA).</p>\n<p>Los recursos utilizados (imágenes, vídeos y materiales digitales) respetan los derechos de autor y han sido seleccionados para uso educativo.</p>\n<p>Este recurso puede ser reutilizado y adaptado para otros contextos educativos, respetando la licencia indicada.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778309088579-n4oknajo8</odePageId>
+      <odeBlockId>block-1778311591713-lpjh3g2sp</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778309088579-n4oknajo8</odePageId>
+          <odeBlockId>block-1778311591713-lpjh3g2sp</odeBlockId>
+          <odeIdeviceId>idevice-1778311591712-l5a13rcoy</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">ActívatEF</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">-</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Laura Rodríguez Pérez</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#ff00ea;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
